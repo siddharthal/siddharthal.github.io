@@ -16,7 +16,7 @@ news: true  # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
 ---
 
-I am a Ph.D. candidate (ABD) in the Department of Computer Science at the University of Illinois Urbana-Champaign, advised by Prof. Jimeng Sun, and I expect to graduate in April 2027. My research is on generative modeling, LLM post-training, and reliable machine learning under distribution shift, with applications in molecular and protein design. My thesis is on *Reliable and Controllable AI for Real-World Molecular Discovery*. My current interests include:
+I am a Ph.D. candidate (ABD) in the Department of Computer Science at the University of Illinois Urbana-Champaign, advised by Prof. Jimeng Sun, and I expect to graduate in April 2027. My research is on generative modeling, LLM post-training, and reliable machine learning under distribution shift, with applications in molecular and protein design. My current interests include:
  - **Generative modeling and LLM post-training:** diffusion and flow-matching models with inference-time steering, and RLHF / preference-based post-training of LLMs for controllable, objective-aligned generation.
  - **Reliable ML and uncertainty quantification:** conformal prediction with finite-sample guarantees under covariate shift, for calibrated selection and decision-making from predictive and generative models.
  - **Protein-ligand structure, binding, and molecular dynamics:** steering diffusion models for structure prediction, binding-affinity models that generalize across targets, and ML-accelerated molecular dynamics for rare-event sampling, free energies, and kinetics.
